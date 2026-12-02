@@ -266,7 +266,7 @@ details.more li { margin: 4px 0; }
   <footer class="foot">
     <p id="foot-data"></p>
     <p>이 앱은 어느 배달앱과도 관계가 없는 개인이 만든 비공식 안내입니다. 실제 결제 금액은 가게·지역·시간에 따라 다르며, 주문 화면에 찍힌 금액이 기준입니다.</p>
-    <p class="links"><a id="fb" href="https://www.threads.com/@yangjinhyuk.yt" target="_blank" rel="noopener">틀린 정보 제보 · 의견</a><a href="privacy.html" id="pv">개인정보 처리방침</a><span id="ver"></span></p>
+    <p class="links"><a id="fb" href="https://www.threads.com/@yangjinhyuk.yt" target="_blank" rel="noopener" aria-label="의견 보내기, 틀린 정보 제보">의견 보내기 · 틀린 정보 제보</a><a href="privacy.html" id="pv">개인정보 처리방침</a><span id="ver"></span></p>
     <p class="by">만든 사람 · 말로 코딩하는 번역가 양진혁</p>
   </footer>
 </div>
@@ -346,7 +346,7 @@ var Card = (function () {
 (function () {
   'use strict';
   var CONFIG = {
-    name: '만원의행복', tag: '만원의행복', version: 'v0.2',
+    name: '만원의행복', tag: '만원의행복', version: 'v0.2.1',
     appUrl: 'https://manwonhappy.github.io/',
     feedback: 'https://www.threads.com/@yangjinhyuk.yt'
   };
@@ -581,7 +581,7 @@ var Card = (function () {
       var x = i.x, when = (i.a === 'soon' ? md(x.start) + '부터' + (x.end ? ' ' + md(x.end) + '까지' : '') : period(x, t)) + ' · ' + (x.region ? D.regions[x.region] : '전국');
       return '<article class="ev"><h3><span class="app">' + esc(appName(x.app)) + '</span>' + esc(x.title) + '<em>' + esc(when) + '</em></h3><p>' + esc(i.text) + '</p><p class="cutwrap"><b>합계로 보면</b><span class="cut">' + esc(i.cut) + '</span></p>' + srcLine(x) + '</article>';
     }).join('') : '<p class="empty">지금 살아 있는 행사가 없습니다.</p>';
-    h += '<p class="tip">빠진 행사나 틀린 금액을 보셨나요? <a href="' + esc(CONFIG.feedback) + '" target="_blank" rel="noopener">알려 주시면</a> 확인해서 싣습니다.</p>';
+    h += '<p class="tip">빠진 행사나 틀린 금액을 보셨나요? <a href="' + esc(CONFIG.feedback) + '" target="_blank" rel="noopener">의견 보내기</a>로 알려 주시면 확인해서 싣습니다.</p>';
     $('#board').innerHTML = h;
   }
   function num(s) { var n = parseInt(String(s).replace(/[^0-9]/g, ''), 10); return isFinite(n) ? n : null; }

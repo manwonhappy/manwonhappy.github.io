@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://manwonhappy.github.io/sitemap.xml
