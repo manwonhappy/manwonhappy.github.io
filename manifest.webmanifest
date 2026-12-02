@@ -1,0 +1,31 @@
+{
+  "name": "만원의행복",
+  "short_name": "만원의행복",
+  "lang": "ko",
+  "description": "배달의민족·쿠팡이츠·요기요·땡겨요·먹깨비 행사와 쿠폰을 모아, 배달비까지 다 넣고 만 원 안쪽으로 시키는 길을 싼 순서로 보여 줍니다. 5천 원 도전도 있습니다. 가입 없음, 무료.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#e9e3d6",
+  "theme_color": "#e9e3d6",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
