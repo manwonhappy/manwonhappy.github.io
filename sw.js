@@ -1,7 +1,7 @@
 // 만원의행복의 서비스 워커.
 // - 페이지와 자료(data.json)는 열 때마다 서버에 새것이 있는지 묻고, 인터넷이 안 될 때만 저장해 둔 것을 쓴다.
 // - 이름이 manwonhappy- 로 시작하는 저장분만 다룬다.
-var PREFIX = 'manwonhappy-', CACHE = PREFIX + '4a2d5cdf';
+var PREFIX = 'manwonhappy-', CACHE = PREFIX + '7a6b541c';
 var HOME = new URL('./', self.location).pathname;
 var FILES = ['./index.html', './data.json', './privacy.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 function mine(req) { return caches.open(CACHE).then(function (c) { return c.match(req); }); }
