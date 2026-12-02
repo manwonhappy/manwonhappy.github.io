@@ -245,7 +245,7 @@ details.more li { margin: 4px 0; }
   </header>
 
   <nav class="jump" aria-label="바로 가기">
-    <a href="#today">오늘의 길</a><a href="#board">행사 게시판</a><a href="#calc">계산기</a><a href="#guide">보는 법</a><a href="#pick">내게 맞는 배달앱은?</a>
+    <a href="#today">오늘의 길</a><a href="#board">행사 게시판</a><a href="#calc">계산기</a><a href="#guide">사용법</a><a href="#pick">내게 맞는 배달앱은?</a>
   </nav>
 
   <div id="stale" class="notice" hidden></div>
@@ -267,7 +267,7 @@ details.more li { margin: 4px 0; }
   <section id="calc" class="calc"></section>
 
   <section id="guide" class="guide">
-    <h2>보는 법</h2>
+    <h2>사용법</h2>
     <details open><summary>합계는 어떻게 계산하나요?</summary><p>음식값에서 쿠폰과 할인을 빼고, 배달비와 그 밖에 붙는 돈을 더한 금액입니다. 주문 화면 맨 아래에 찍히는 최종 결제 금액과 같은 값입니다. 이 금액이 고른 상한 안쪽일 때만 ‘되는 길’로 칩니다. 멤버십 구독료는 주문 한 건에 붙는 돈이 아니어서 합계에 넣지 않고 영수증에 따로 적어 둡니다.</p></details>
     <details><summary>상한은 왜 셋인가요?</summary><p>기본은 만 원입니다. 배달비까지 넣고 만 원 안쪽이면 요즘 물가에 한 끼로 괜찮다고 봤습니다. 더 아끼고 싶으면 7천 원을, 끝까지 가 보고 싶으면 5천 원 도전을 고르세요. 5천 원은 시한 특가나 첫 주문 쿠폰이 있어야 열리는 날이 많아서, 길이 없는 날은 없다고 적습니다.</p></details>
     <details><summary>순위는 무엇을 기준으로 하나요?</summary><p>합계가 싼 순서입니다. ‘얼마부터’라고 적힌 길은 그 서비스에서 가장 싼 메뉴를 골랐을 때의 금액입니다. 우리 동네에 그 값의 메뉴가 있는지는 가게에 따라 달라서, 앱에서 가격 낮은 순으로 보는 것이 가장 빠릅니다.</p></details>
@@ -440,7 +440,7 @@ var Card = (function () {
 (function () {
   'use strict';
   var CONFIG = {
-    name: '만원의행복', tag: '만원의행복', version: 'v0.2.7',
+    name: '만원의행복', tag: '만원의행복', version: 'v0.2.8',
     appUrl: 'https://manwonhappy.github.io/',
     feedback: 'https://www.threads.com/@yangjinhyuk.yt'
   };
