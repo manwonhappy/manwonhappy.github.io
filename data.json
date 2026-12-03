@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated": "2026-12-02",
-  "updatedBy": "1000원 딜 소진 제보 반영, 배달앱 소개 칸 추가",
+  "updated": "2026-12-03",
+  "updatedBy": "자동 갱신",
   "tiers": [
     10000,
     7000,
@@ -32,6 +32,10 @@
     "doeat": {
       "name": "두잇",
       "short": "두잇"
+    },
+    "teukgeup": {
+      "name": "배달특급",
+      "short": "배달특급"
     }
   },
   "passes": {
@@ -55,7 +59,11 @@
     "seoul": "서울",
     "gwangyang": "전남 광양",
     "boseong": "전남 보성",
-    "hwasun": "전남 화순"
+    "hwasun": "전남 화순",
+    "yeosu": "전남 여수",
+    "yeongju": "경북 영주",
+    "geoje": "경남 거제",
+    "gyeonggi": "경기"
   },
   "routes": [
     {
@@ -361,7 +369,7 @@
       ],
       "caveat": "3,000원 쿠폰의 '1만 2천 원 이상 결제'가 할인 전 금액인지 할인 후 금액인지는 기사에 없습니다. 예산이 떨어지면 끝납니다.",
       "conf": "press",
-      "checked": "2026-12-01",
+      "checked": "2026-12-03",
       "src": [
         {
           "name": "일간투데이 2026.12.1",
@@ -442,7 +450,7 @@
       ],
       "caveat": "쿠폰은 모두 1,100장이고 떨어지면 끝납니다. 배달비가 0원이어야 만 원입니다.",
       "conf": "press",
-      "checked": "2026-12-01",
+      "checked": "2026-12-03",
       "src": [
         {
           "name": "K채널 2026.12.1",
@@ -485,11 +493,99 @@
       ],
       "caveat": "12월 말까지 수요일에는 '먹깨비 데이' 2,000원 쿠폰을 함께 쓸 수 있습니다. 그날은 2,000원이 더 빠져 10,000원 + 배달비입니다.",
       "conf": "press",
-      "checked": "2026-12-01",
+      "checked": "2026-12-03",
       "src": [
         {
           "name": "GNN뉴스통신 2026.12.1",
           "url": "https://www.gnnnews.kr/225397"
+        }
+      ]
+    },
+    {
+      "id": "mukkebi-yeosu-yearend",
+      "app": "mukkebi",
+      "title": "여수 연말 3,000원 쿠폰",
+      "menu": "여수시 먹깨비 가맹점 12,000원어치",
+      "start": "2026-12-03",
+      "end": null,
+      "life": 14,
+      "region": "yeosu",
+      "pass": null,
+      "first": false,
+      "lines": [
+        {
+          "t": "menu",
+          "label": "담은 음식값",
+          "won": 12000
+        },
+        {
+          "t": "disc",
+          "label": "1만 2천 원 이상 쿠폰",
+          "won": -3000
+        },
+        {
+          "t": "fee",
+          "label": "배달비",
+          "won": null,
+          "hint": "가게마다 다름. 주문 화면의 금액"
+        }
+      ],
+      "how": [
+        "먹깨비 앱에서 여수 가맹점을 고르고 12,000원 이상 담습니다.",
+        "3,000원 쿠폰은 하루 500장까지 선착순으로 나갑니다. 쿠폰을 받는 자리는 기사에 없으니 앱에서 확인합니다.",
+        "주문 화면에서 쿠폰이 적용됐는지와 배달비를 확인합니다."
+      ],
+      "caveat": "시작한 날과 한 사람이 몇 번 쓸 수 있는지는 기사에 없습니다. 준비한 수량이 떨어지면 일찍 끝납니다. 배달비가 1,000원 이하여야 만 원 안쪽입니다.",
+      "conf": "press",
+      "checked": "2026-12-03",
+      "src": [
+        {
+          "name": "웹이코노미 2026.12.3",
+          "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2402204"
+        }
+      ]
+    },
+    {
+      "id": "mukkebi-yeongju-sangsaeng",
+      "app": "mukkebi",
+      "title": "영주 3,000원 할인 (1인 1회)",
+      "menu": "영주시 먹깨비 가맹점 주문",
+      "start": "2026-12-01",
+      "end": "2027-01-31",
+      "region": "yeongju",
+      "pass": null,
+      "first": false,
+      "lines": [
+        {
+          "t": "menu",
+          "label": "담은 음식값",
+          "won": null,
+          "hint": "최소주문금액은 기사에 없음. 담은 금액"
+        },
+        {
+          "t": "disc",
+          "label": "3천 원 할인",
+          "won": -3000
+        },
+        {
+          "t": "fee",
+          "label": "배달비",
+          "won": null,
+          "hint": "가게마다 다름. 주문 화면의 금액"
+        }
+      ],
+      "how": [
+        "먹깨비 앱에서 영주 가맹점의 음식을 담습니다.",
+        "주문할 때 3,000원이 바로 빠집니다. 한 사람 한 번입니다.",
+        "아래 칸에 음식값과 배달비를 넣어 합계를 봅니다."
+      ],
+      "caveat": "최소주문금액과 쿠폰을 받는 방법은 기사에 없습니다. 6,600여 명에게 돌아가는 분량이라 기간 안에도 먼저 끝날 수 있습니다.",
+      "conf": "press",
+      "checked": "2026-12-03",
+      "src": [
+        {
+          "name": "국제뉴스 2026.11.30",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3767503"
         }
       ]
     }
@@ -602,6 +698,83 @@
         {
           "name": "서울시 내 손안에 서울 2026.7.8",
           "url": "https://mediahub.seoul.go.kr/archives/2018664"
+        }
+      ]
+    },
+    {
+      "id": "mukkebi-geoje-yearend",
+      "app": "mukkebi",
+      "title": "거제 연말 1만 원 할인",
+      "start": "2026-12-04",
+      "end": null,
+      "life": 14,
+      "region": "geoje",
+      "text": "12월 4일부터 거제시 먹깨비에서 3만 원 이상 주문하면 1만 원을 바로 깎아 줍니다. 하루 한 번 쓸 수 있고, 사업비가 떨어지면 끝납니다.",
+      "cut": "3만 원 이상이어야 해서 할인 뒤에도 20,000원 + 배달비입니다. 여럿이 먹는 주문에 맞습니다.",
+      "conf": "press",
+      "checked": "2026-12-03",
+      "src": [
+        {
+          "name": "거제저널 2026.12.3",
+          "url": "https://www.geojejournal.co.kr/news/articleView.html?idxno=209375"
+        }
+      ]
+    },
+    {
+      "id": "teukgeup-tongkeun-dec",
+      "app": "teukgeup",
+      "title": "배달특급 통큰세일 5,000원",
+      "start": "2026-12-04",
+      "end": "2026-12-10",
+      "region": "gyeonggi",
+      "text": "12월 4일부터 10일까지 경기도 배달특급에서 2만 원 이상 주문에 쓰는 5,000원 쿠폰이 날마다 나옵니다. 한 사람 하루 한 번. 지역화폐로 결제하는 사람과 처음 쓰는 사람에게 주는 쿠폰도 따로 있는데, 금액과 조건은 기사에 없고 앱에서 확인하라고 했습니다.",
+      "cut": "2만 원 이상이어야 해서 할인 뒤에도 15,000원 + 배달비입니다. 만 원을 넘습니다.",
+      "conf": "press",
+      "checked": "2026-12-03",
+      "src": [
+        {
+          "name": "경기뉴스광장 2026.12.3",
+          "url": "https://www.ggplaza.co.kr/news/article.html?no=62427"
+        },
+        {
+          "name": "월드장애인사랑뉴스 2026.12.3",
+          "url": "https://www.youcandonews.com/news/articleView.html?idxno=22559"
+        }
+      ]
+    },
+    {
+      "id": "ddangyo-lotteon-dec",
+      "app": "ddangyo",
+      "title": "롯데온 제휴 3,000원 할인",
+      "start": "2026-11-25",
+      "end": "2026-12-31",
+      "region": null,
+      "text": "12월 31일까지 롯데온과 땡겨요가 함께 하는 행사. 롯데온 고객은 땡겨요에서 15,000원 이상 주문하면 3,000원 할인. 땡겨요에서 롯데온으로 넘어간 고객에게는 유형에 따라 최대 13,000원 쿠폰(롯데온에서 쓰는 쿠폰). 쿠폰을 받는 방법과 횟수는 확인하지 못했습니다.",
+      "cut": "15,000원에서 3,000원이 빠져 12,000원 + 배달비입니다. 만 원을 조금 넘습니다.",
+      "conf": "press",
+      "checked": "2026-12-03",
+      "src": [
+        {
+          "name": "뉴스1 2026.11.25",
+          "url": "https://www.news1.kr/industry/distribution/6364655"
+        }
+      ]
+    },
+    {
+      "id": "ddangyo-xmas-cake",
+      "app": "ddangyo",
+      "title": "크리스마스 케이크 사전예약",
+      "start": "2026-11-23",
+      "end": "2026-12-16",
+      "region": null,
+      "text": "12월 16일까지 땡겨요에서 파리바게뜨·뚜레쥬르·배스킨라빈스·파스쿠찌·파리크라상 케이크를 미리 예약하면 브랜드에 따라 5,000원에서 11,000원 할인. 가입 뒤 첫 주문이면 5,000원 쿠폰을 함께 쓸 수 있습니다.",
+      "cut": "케이크 값이 기사에 없어 합계를 계산하지 못했습니다. 한 끼 배달과는 쓰임이 다릅니다.",
+      "conf": "press",
+      "checked": "2026-12-03",
+      "src": [
+        {
+          "name": "싱글리스트 2026.11.23",
+          "url": "https://www.slist.kr/news/articleView.html?idxno=784114"
         }
       ]
     }
