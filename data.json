@@ -380,6 +380,50 @@
       ]
     },
     {
+      "id": "baemin-hansot-yearend",
+      "app": "baemin",
+      "title": "한솥도시락 3,000원 쿠폰",
+      "menu": "한솥도시락 도시락 1개",
+      "start": "2026-12-10",
+      "end": "2027-01-03",
+      "region": null,
+      "pass": null,
+      "first": false,
+      "lines": [
+        {
+          "t": "menu",
+          "label": "담은 도시락값",
+          "won": null,
+          "hint": "메뉴마다 다름. 주문 화면의 음식값"
+        },
+        {
+          "t": "disc",
+          "label": "한솥 연말 쿠폰",
+          "won": -3000
+        },
+        {
+          "t": "fee",
+          "label": "배달비",
+          "won": null,
+          "hint": "보도에 없음. 주문 화면의 금액을 넣어 보세요"
+        }
+      ],
+      "how": [
+        "배민 앱에서 한솥도시락 가게를 찾아 도시락을 담습니다. 배민에 들어온 한솥 가맹점 전체가 대상입니다.",
+        "결제 단계에서 3,000원 할인 쿠폰을 적용합니다.",
+        "결제 전 화면에서 최소주문금액과 배달비를 확인합니다."
+      ],
+      "caveat": "보도에는 2027년 1월 3일까지라는 끝나는 날만 있고, 시작일·최소주문금액·쿠폰 수량은 나오지 않았습니다.",
+      "conf": "press",
+      "checked": "2026-12-10",
+      "src": [
+        {
+          "name": "베이비뉴스 2026.12.10",
+          "url": "https://www.ibabynews.com/news/articleView.html?idxno=158048"
+        }
+      ]
+    },
+    {
       "id": "mukkebi-boseong-yearend",
       "app": "mukkebi",
       "title": "보성 연말 5,000원 할인",
