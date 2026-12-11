@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "updatedBy": "자동 갱신",
   "tiers": [
     10000,
@@ -66,7 +66,8 @@
     "gyeonggi": "경기",
     "busan": "부산",
     "gangneung": "강원 강릉",
-    "jeju": "제주"
+    "jeju": "제주",
+    "namhae": "경남 남해"
   },
   "routes": [
     {
@@ -601,6 +602,49 @@
           "url": "https://www.imaeil.com/page/view/2026113009574702222"
         }
       ]
+    },
+    {
+      "id": "mukkebi-namhae-finale",
+      "app": "mukkebi",
+      "title": "남해 피날레 페스타 5,000원 할인",
+      "menu": "남해군 먹깨비 가맹점 15,000원어치",
+      "start": "2026-11-01",
+      "end": "2026-12-31",
+      "region": "namhae",
+      "pass": null,
+      "first": false,
+      "lines": [
+        {
+          "t": "menu",
+          "label": "담은 음식값",
+          "won": 15000
+        },
+        {
+          "t": "disc",
+          "label": "1만 5천 원 이상 할인",
+          "won": -5000
+        },
+        {
+          "t": "fee",
+          "label": "배달비",
+          "won": null,
+          "hint": "가게마다 다름. 주문 화면의 금액"
+        }
+      ],
+      "how": [
+        "먹깨비 앱을 엽니다.",
+        "남해 가게에서 15,000원 이상 담아 주문하면 5,000원이 빠집니다.",
+        "한 사람 하루 한 번입니다."
+      ],
+      "caveat": "예산이 떨어지면 일찍 끝납니다. 10월 말 보도라 지금도 되는지 앱에서 확인해야 합니다. 배달비가 0원이어야 만 원입니다.",
+      "conf": "press",
+      "checked": "2026-12-11",
+      "src": [
+        {
+          "name": "투데이서경 2026.10.26",
+          "url": "https://www.todayscs.com/news/articleView.html?idxno=19409"
+        }
+      ]
     }
   ],
   "events": [
@@ -738,28 +782,6 @@
         {
           "name": "거제저널 2026.12.3",
           "url": "https://www.geojejournal.co.kr/news/articleView.html?idxno=209375"
-        }
-      ]
-    },
-    {
-      "id": "teukgeup-tongkeun-dec",
-      "app": "teukgeup",
-      "title": "배달특급 통큰세일 5,000원",
-      "start": "2026-12-04",
-      "end": "2026-12-10",
-      "region": "gyeonggi",
-      "text": "12월 4일부터 10일까지 경기도 배달특급에서 2만 원 이상 주문에 쓰는 5,000원 쿠폰이 날마다 나옵니다. 한 사람 하루 한 번. 지역화폐로 결제하는 사람과 처음 쓰는 사람에게 주는 쿠폰도 따로 있는데, 금액과 조건은 기사에 없고 앱에서 확인하라고 했습니다.",
-      "cut": "2만 원 이상이어야 해서 할인 뒤에도 15,000원 + 배달비입니다. 만 원을 넘습니다.",
-      "conf": "press",
-      "checked": "2026-12-04",
-      "src": [
-        {
-          "name": "경기뉴스광장 2026.12.3",
-          "url": "https://www.ggplaza.co.kr/news/article.html?no=62427"
-        },
-        {
-          "name": "월드장애인사랑뉴스 2026.12.3",
-          "url": "https://www.youcandonews.com/news/articleView.html?idxno=22559"
         }
       ]
     },
