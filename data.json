@@ -36,6 +36,10 @@
     "teukgeup": {
       "name": "배달특급",
       "short": "배달특급"
+    },
+    "baedalmoa": {
+      "name": "배달모아",
+      "short": "배달모아"
     }
   },
   "passes": {
@@ -67,7 +71,8 @@
     "busan": "부산",
     "gangneung": "강원 강릉",
     "jeju": "제주",
-    "namhae": "경남 남해"
+    "namhae": "경남 남해",
+    "jecheon": "충북 제천"
   },
   "routes": [
     {
@@ -643,6 +648,103 @@
         {
           "name": "투데이서경 2026.10.26",
           "url": "https://www.todayscs.com/news/articleView.html?idxno=19409"
+        }
+      ]
+    },
+    {
+      "id": "baedalmoa-jecheon-dec-3000",
+      "app": "baedalmoa",
+      "title": "제천 배달모아 3,000원 할인권",
+      "menu": "제천 배달모아 가맹점 주문",
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "region": "jecheon",
+      "pass": null,
+      "first": false,
+      "lines": [
+        {
+          "t": "menu",
+          "label": "담은 음식값",
+          "won": 15000,
+          "floor": true
+        },
+        {
+          "t": "disc",
+          "label": "3천 원 할인권",
+          "won": -3000
+        },
+        {
+          "t": "fee",
+          "label": "배달비",
+          "won": null,
+          "hint": "기사에 없음. 주문 화면의 배달비"
+        }
+      ],
+      "how": [
+        "배달모아 앱에서 제천 가맹점의 음식을 15,000원 이상 담습니다.",
+        "주문할 때 3,000원 할인권을 씁니다. 하루 한 번 쓸 수 있습니다.",
+        "아래 칸에 배달비를 넣어 합계를 봅니다."
+      ],
+      "caveat": "할인권은 선착순 3,500명에게 돌아가 먼저 끝날 수 있습니다. 할인권을 받는 방법과 배달비는 기사에 없습니다.",
+      "conf": "press",
+      "checked": "2026-12-11",
+      "src": [
+        {
+          "name": "웹이코노미 2026.12.11",
+          "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2412741"
+        },
+        {
+          "name": "뉴스1 2026.12.11",
+          "url": "https://www.news1.kr/local/sejong-chungbuk/6384063"
+        }
+      ]
+    },
+    {
+      "id": "baedalmoa-jecheon-dec-5000",
+      "app": "baedalmoa",
+      "title": "제천 배달모아 5,000원 할인권",
+      "menu": "제천 배달모아 가맹점 주문",
+      "start": "2026-12-21",
+      "end": null,
+      "life": 14,
+      "region": "jecheon",
+      "pass": null,
+      "first": false,
+      "lines": [
+        {
+          "t": "menu",
+          "label": "담은 음식값",
+          "won": 15000,
+          "floor": true
+        },
+        {
+          "t": "disc",
+          "label": "5천 원 할인권",
+          "won": -5000
+        },
+        {
+          "t": "fee",
+          "label": "배달비",
+          "won": null,
+          "hint": "기사에 없음. 주문 화면의 배달비"
+        }
+      ],
+      "how": [
+        "배달모아 앱에서 제천 가맹점의 음식을 15,000원 이상 담습니다.",
+        "주문할 때 5,000원 할인권을 씁니다. 하루 한 번 쓸 수 있습니다.",
+        "아래 칸에 배달비를 넣어 합계를 봅니다."
+      ],
+      "caveat": "할인권은 선착순 6,000명에게 돌아가 먼저 끝날 수 있습니다. 할인권을 받는 방법과 배달비는 기사에 없습니다.",
+      "conf": "press",
+      "checked": "2026-12-11",
+      "src": [
+        {
+          "name": "웹이코노미 2026.12.11",
+          "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2412741"
+        },
+        {
+          "name": "뉴스1 2026.12.11",
+          "url": "https://www.news1.kr/local/sejong-chungbuk/6384063"
         }
       ]
     }
