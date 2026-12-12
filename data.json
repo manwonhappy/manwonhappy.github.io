@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "updatedBy": "자동 갱신",
   "tiers": [
     10000,
@@ -72,7 +72,8 @@
     "gangneung": "강원 강릉",
     "jeju": "제주",
     "namhae": "경남 남해",
-    "jecheon": "충북 제천"
+    "jecheon": "충북 제천",
+    "miryang": "경남 밀양"
   },
   "routes": [
     {
@@ -1028,6 +1029,46 @@
         {
           "name": "서플(연합뉴스 전재) 2026.8.23",
           "url": "https://supple.kr/news/cmt4xpy6v00bb3cn36x7fx8nv"
+        }
+      ]
+    },
+    {
+      "id": "ddangyo-miryang-payback",
+      "app": "ddangyo",
+      "title": "밀양 땡겨요 결제액 50% 페이백",
+      "start": "2026-12-15",
+      "end": "2026-12-22",
+      "region": "miryang",
+      "text": "12월 15일부터 22일까지 밀양에서 땡겨요로 주문한 결제액의 50%를 지류 밀양사랑상품권으로 돌려받습니다. 12월 21일과 22일 오후 1시부터 7시까지 밀양아리랑시장 주차장 고객센터에서 종이 영수증 원본이나 앱의 주문 내역을 보여 주고 받습니다. 대리 수령과 화면 캡처는 안 되고, 1,000원 아래는 버립니다. 사업비 880만 원이 떨어지면 일찍 끝납니다.",
+      "cut": "주문할 때 내는 돈은 그대로이고 나중에 상품권으로 절반을 돌려받는 방식이라 결제 화면의 합계는 줄지 않습니다. 최소주문금액과 1인 한도는 기사에 없습니다.",
+      "conf": "press",
+      "checked": "2026-12-12",
+      "src": [
+        {
+          "name": "CNB뉴스 2026.12.9",
+          "url": "https://www.cnbnews.com/news/articleView.html?idxno=1027459"
+        },
+        {
+          "name": "신아일보 2026.12.10",
+          "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093344"
+        }
+      ]
+    },
+    {
+      "id": "coupang-gongcha-dec",
+      "app": "coupang",
+      "title": "공차 쿠팡이츠 할인 (12월 13일까지)",
+      "start": "2026-12-07",
+      "end": "2026-12-13",
+      "region": null,
+      "text": "12월 7일부터 13일까지 쿠팡이츠에서 공차 메뉴를 18,000원 이상 주문하면 3,000원에서 최대 6,000원까지 깎아 줍니다. 할인 폭이 어떻게 정해지는지는 기사에 없습니다.",
+      "cut": "18,000원 이상이어야 해서 가장 많이 깎여도 12,000원 + 배달비입니다. 음료 여러 잔을 함께 시킬 때 맞습니다.",
+      "conf": "press",
+      "checked": "2026-12-12",
+      "src": [
+        {
+          "name": "뉴스탭 2026.12.2",
+          "url": "https://www.newstap.co.kr/news/articleView.html?idxno=338936"
         }
       ]
     }
