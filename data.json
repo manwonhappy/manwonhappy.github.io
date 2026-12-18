@@ -74,7 +74,8 @@
     "namhae": "경남 남해",
     "jecheon": "충북 제천",
     "miryang": "경남 밀양",
-    "yanggu": "강원 양구"
+    "yanggu": "강원 양구",
+    "suncheon": "전남 순천"
   },
   "routes": [
     {
@@ -837,6 +838,58 @@
         {
           "name": "신아일보 2026.12.14",
           "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094587"
+        }
+      ]
+    },
+    {
+      "id": "mukkebi-suncheon-yearend",
+      "app": "mukkebi",
+      "title": "순천 연말 할인 (쿠폰 두 장)",
+      "menu": "순천시 먹깨비 가맹점 20,000원어치",
+      "start": "2026-12-19",
+      "end": "2026-12-31",
+      "region": "suncheon",
+      "pass": null,
+      "first": false,
+      "lines": [
+        {
+          "t": "menu",
+          "label": "담은 음식값",
+          "won": 20000
+        },
+        {
+          "t": "disc",
+          "label": "2만 원 이상 쿠폰",
+          "won": -10000
+        },
+        {
+          "t": "disc",
+          "label": "순천사랑상품권 결제 할인",
+          "won": -3000
+        },
+        {
+          "t": "fee",
+          "label": "배달비",
+          "won": null,
+          "hint": "기사에 없음. 주문 화면의 배달비"
+        }
+      ],
+      "how": [
+        "12월 19일부터 31일까지 엽니다.",
+        "먹깨비 앱에서 순천 가맹점의 음식을 20,000원 이상 담고 1만 원 할인쿠폰을 씁니다.",
+        "순천사랑상품권으로 결제하면 3,000원 할인을 함께 받을 수 있습니다. 두 할인은 각각 1인 1회입니다."
+      ],
+      "caveat": "쿠폰을 받는 방법과 배달비는 기사에 없습니다. 3,000원 할인의 '1만 2천 원 이상 주문'이 할인 전 금액인지는 기사에 없습니다. 예산이 떨어지면 일찍 끝납니다.",
+      "conf": "press",
+      "checked": "2026-12-18",
+      "src": [
+        {
+          "name": "전남일보 2026.12.18",
+          "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000094930"
+        },
+        {
+          "name": "웹이코노미 2026.12.18",
+          "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2422696"
         }
       ]
     }
