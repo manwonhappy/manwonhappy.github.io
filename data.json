@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "updatedBy": "자동 갱신",
   "tiers": [
     10000,
@@ -659,54 +659,6 @@
       ]
     },
     {
-      "id": "baedalmoa-jecheon-dec-3000",
-      "app": "baedalmoa",
-      "title": "제천 배달모아 3,000원 할인권",
-      "menu": "제천 배달모아 가맹점 주문",
-      "start": "2026-12-14",
-      "end": "2026-12-20",
-      "region": "jecheon",
-      "pass": null,
-      "first": false,
-      "lines": [
-        {
-          "t": "menu",
-          "label": "담은 음식값",
-          "won": 15000,
-          "floor": true
-        },
-        {
-          "t": "disc",
-          "label": "3천 원 할인권",
-          "won": -3000
-        },
-        {
-          "t": "fee",
-          "label": "배달비",
-          "won": null,
-          "hint": "기사에 없음. 주문 화면의 배달비"
-        }
-      ],
-      "how": [
-        "배달모아 앱에서 제천 가맹점의 음식을 15,000원 이상 담습니다.",
-        "주문할 때 3,000원 할인권을 씁니다. 하루 한 번 쓸 수 있습니다.",
-        "아래 칸에 배달비를 넣어 합계를 봅니다."
-      ],
-      "caveat": "할인권은 선착순 3,500명에게 돌아가 먼저 끝날 수 있습니다. 할인권을 받는 방법과 배달비는 기사에 없습니다.",
-      "conf": "press",
-      "checked": "2026-12-11",
-      "src": [
-        {
-          "name": "웹이코노미 2026.12.11",
-          "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2412741"
-        },
-        {
-          "name": "뉴스1 2026.12.11",
-          "url": "https://www.news1.kr/local/sejong-chungbuk/6384063"
-        }
-      ]
-    },
-    {
       "id": "baedalmoa-jecheon-dec-5000",
       "app": "baedalmoa",
       "title": "제천 배달모아 5,000원 할인권",
@@ -752,49 +704,6 @@
         {
           "name": "뉴스1 2026.12.11",
           "url": "https://www.news1.kr/local/sejong-chungbuk/6384063"
-        }
-      ]
-    },
-    {
-      "id": "mukkebi-yanggu-yearend",
-      "app": "mukkebi",
-      "title": "양구 연말 4,000원 할인 (1인 1회)",
-      "menu": "양구군 먹깨비 가맹점 15,000원어치",
-      "start": "2026-12-10",
-      "end": "2026-12-20",
-      "region": "yanggu",
-      "pass": null,
-      "first": false,
-      "lines": [
-        {
-          "t": "menu",
-          "label": "담은 음식값",
-          "won": 15000
-        },
-        {
-          "t": "disc",
-          "label": "1만 5천 원 이상 쿠폰",
-          "won": -4000
-        },
-        {
-          "t": "fee",
-          "label": "배달비",
-          "won": null,
-          "hint": "기사에 없음. 주문 화면의 배달비"
-        }
-      ],
-      "how": [
-        "먹깨비 앱에서 양구 가맹점의 음식을 15,000원 이상 담습니다.",
-        "앱에서 바로 결제하면 4,000원이 빠집니다. 행사 기간에 한 사람 한 번입니다.",
-        "양구사랑상품권으로 결제하면 상품권 캐시백도 함께 받습니다."
-      ],
-      "caveat": "쿠폰을 받는 방법과 배달비는 기사에 없습니다. 예산이 떨어지면 일찍 끝납니다. 배달비가 0원이어야 11,000원입니다.",
-      "conf": "press",
-      "checked": "2026-12-14",
-      "src": [
-        {
-          "name": "신아일보 2026.12.14",
-          "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094587"
         }
       ]
     },
