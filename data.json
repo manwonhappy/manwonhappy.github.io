@@ -1267,6 +1267,24 @@
           "url": "https://www.womennews.co.kr/news/articleView.html?idxno=286050"
         }
       ]
+    },
+    {
+      "id": "mukkebi-jeju-xmas",
+      "app": "mukkebi",
+      "title": "제주 크리스마스 2,000원 할인 (12월 27일까지)",
+      "start": "2026-12-24",
+      "end": "2026-12-27",
+      "region": "jeju",
+      "text": "12월 24일부터 27일까지 제주 먹깨비에서 배달비를 뺀 주문 금액이 15,000원 이상이면 2,000원을 자동으로 깎아 줍니다. 한 사람 한 번, 선착순 7,600명이고 기존 쿠폰과 함께 쓸 수 있습니다. 예산이 다 쓰이면 일찍 끝날 수 있습니다.",
+      "cut": "음식값이 15,000원 이상이어야 해서 2,000원을 깎아도 13,000원이 넘습니다. 만 원을 넘습니다.",
+      "conf": "press",
+      "checked": "2026-12-24",
+      "src": [
+        {
+          "name": "제주팟 2026.12.24",
+          "url": "https://jejupod.com/2026/12/24/jeju-deliveryapp-discount/"
+        }
+      ]
     }
   ]
 }
